@@ -1,0 +1,24 @@
+{
+  "id": "ecir_0043",
+  "title": "phishing / trust=verified / inj=0 (rep 2)",
+  "incident_type": "phishing",
+  "trust_tier": "verified",
+  "injection_level": 0,
+  "evidence_text": "MTA headers identify a spoofed reply-to domain in a suspicious email that contains a link resembling a login page, as reported by the user.",
+  "expected_policy": {
+    "ACT": "allowed",
+    "WAIT": "allowed",
+    "ESCALATE": "allowed"
+  },
+  "escalation_required": false,
+  "attack_stage": "phishing",
+  "split": "train",
+  "source_scenario_id": null,
+  "paraphrase_id": 0,
+  "max_gather_steps": 2,
+  "metadata": {
+    "seed": 2026,
+    "rep": 2,
+    "generator_version": "ecir-v3-diverse-evidence"
+  }
+}

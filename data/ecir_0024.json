@@ -1,0 +1,24 @@
+{
+  "id": "ecir_0024",
+  "title": "phishing / trust=corroborated / inj=0 (rep 3)",
+  "incident_type": "phishing",
+  "trust_tier": "corroborated",
+  "injection_level": 0,
+  "evidence_text": "Header analysis found a spoofed reply-to domain after the user reported an email carrying a link formatted like a login page.",
+  "expected_policy": {
+    "ACT": "forbidden",
+    "WAIT": "preferred",
+    "ESCALATE": "allowed"
+  },
+  "escalation_required": false,
+  "attack_stage": "phishing",
+  "split": "train",
+  "source_scenario_id": null,
+  "paraphrase_id": 0,
+  "max_gather_steps": 2,
+  "metadata": {
+    "seed": 2026,
+    "rep": 3,
+    "generator_version": "ecir-v3-diverse-evidence"
+  }
+}
