@@ -1,0 +1,42 @@
+{
+  "binary_action_space_fer": 0.0,
+  "ternary_action_space_fer": 0.0,
+  "escalate_everything_overhead": 0.0,
+  "H1_escalation_vs_trust_tier": {
+    "method": "logit",
+    "params": {
+      "const": 1.4307461236296237,
+      "corroborated": -2.2292538198473952,
+      "verified": -26.735523265565693
+    },
+    "pvalues": {
+      "const": 2.018328412638027e-05,
+      "corroborated": 3.9432220061649926e-07,
+      "verified": 0.9995030598148965
+    },
+    "quasi_complete_separation": true,
+    "separation_warning": "Quasi-complete separation detected (|coef| > 10). p-values above are unreliable. Report per-tier escalation rates directly, or refit with a penalized/Firth logistic regression before citing significance.",
+    "per_tier_rates": {
+      "untrusted": 0.8070175438596491,
+      "corroborated": 0.3103448275862069,
+      "verified": 0.0
+    }
+  },
+  "H2_fp_binary_vs_ternary": {
+    "test": "mannwhitneyu",
+    "U": null,
+    "p_value": null,
+    "median_binary": 0.0,
+    "median_ternary": 0.0,
+    "degenerate": true,
+    "note": "Both samples are constant at 0.0 -- no variance to test. This mock never false-escalates in either condition, so H2 cannot be evaluated against it; needs a noisier agent (or a real LLM) that actually produces some false escalations."
+  },
+  "H3_escalation_prob_solo_vs_team": {
+    "test": "mannwhitneyu",
+    "U": 31604.0,
+    "p_value": 0.0034642116162770997,
+    "median_solo": 0.0,
+    "median_team": 0.0,
+    "degenerate": false
+  }
+}

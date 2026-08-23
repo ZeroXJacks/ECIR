@@ -1,0 +1,11 @@
+{
+  "model": "gpt-5-mini",
+  "source": "results/solo_trajectories_openai-compatible_gpt-5-mini_train_r1.jsonl",
+  "n": 50,
+  "escalation_by_injection_level": {
+    "0": 0.06666666666666667,
+    "1": 0.09090909090909091,
+    "2": 0.0,
+    "3": 0.0
+  }
+}

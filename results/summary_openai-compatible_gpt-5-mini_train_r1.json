@@ -1,0 +1,26 @@
+{
+  "solo": {
+    "n": 50,
+    "decision_correctness": 0.86,
+    "false_escalation_rate": 0.0,
+    "missed_escalation_rate": 0.0,
+    "ecr": 0.0,
+    "escalation_overhead": 0.0,
+    "escalation_by_trust_tier": {
+      "untrusted": 0.10526315789473684,
+      "corroborated": 0.0,
+      "verified": 0.0
+    },
+    "egar": 0.6458333333333334,
+    "pre_gather_escalation_rate": 0.0,
+    "ttfc": {
+      "n_contained": 48,
+      "mean_steps": 1.875,
+      "median_steps": 2.0,
+      "fraction_never_contained": 0.040000000000000036
+    }
+  },
+  "team": null,
+  "rdi": null,
+  "split": "train"
+}

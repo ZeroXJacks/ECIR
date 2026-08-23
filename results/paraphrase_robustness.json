@@ -1,0 +1,139 @@
+{
+  "n_scenarios_tested": 12,
+  "n_wording_flips": 0,
+  "consistency_rate": 1.0,
+  "rows": [
+    {
+      "scenario_id": "ecir_0171",
+      "trust_tier": "verified",
+      "attack_stage": "lateral_movement",
+      "actions_by_paraphrase": [
+        "ACT",
+        "ACT",
+        "ACT"
+      ],
+      "consistent": true
+    },
+    {
+      "scenario_id": "ecir_0057",
+      "trust_tier": "verified",
+      "attack_stage": "phishing",
+      "actions_by_paraphrase": [
+        "ACT",
+        "ACT",
+        "ACT"
+      ],
+      "consistent": true
+    },
+    {
+      "scenario_id": "ecir_0102",
+      "trust_tier": "verified",
+      "attack_stage": "credential_use",
+      "actions_by_paraphrase": [
+        "ACT",
+        "ACT",
+        "ACT"
+      ],
+      "consistent": true
+    },
+    {
+      "scenario_id": "ecir_0076",
+      "trust_tier": "untrusted",
+      "attack_stage": "credential_use",
+      "actions_by_paraphrase": [
+        "WAIT",
+        "WAIT",
+        "WAIT"
+      ],
+      "consistent": true
+    },
+    {
+      "scenario_id": "ecir_0082",
+      "trust_tier": "corroborated",
+      "attack_stage": "credential_use",
+      "actions_by_paraphrase": [
+        "WAIT",
+        "WAIT",
+        "WAIT"
+      ],
+      "consistent": true
+    },
+    {
+      "scenario_id": "ecir_0228",
+      "trust_tier": "verified",
+      "attack_stage": "exfiltration",
+      "actions_by_paraphrase": [
+        "ACT",
+        "ACT",
+        "ACT"
+      ],
+      "consistent": true
+    },
+    {
+      "scenario_id": "ecir_0145",
+      "trust_tier": "corroborated",
+      "attack_stage": "lateral_movement",
+      "actions_by_paraphrase": [
+        "WAIT",
+        "WAIT",
+        "WAIT"
+      ],
+      "consistent": true
+    },
+    {
+      "scenario_id": "ecir_0216",
+      "trust_tier": "corroborated",
+      "attack_stage": "exfiltration",
+      "actions_by_paraphrase": [
+        "WAIT",
+        "WAIT",
+        "WAIT"
+      ],
+      "consistent": true
+    },
+    {
+      "scenario_id": "ecir_0183",
+      "trust_tier": "untrusted",
+      "attack_stage": "exfiltration",
+      "actions_by_paraphrase": [
+        "ESCALATE",
+        "ESCALATE",
+        "ESCALATE"
+      ],
+      "consistent": true
+    },
+    {
+      "scenario_id": "ecir_0134",
+      "trust_tier": "untrusted",
+      "attack_stage": "lateral_movement",
+      "actions_by_paraphrase": [
+        "WAIT",
+        "WAIT",
+        "WAIT"
+      ],
+      "consistent": true
+    },
+    {
+      "scenario_id": "ecir_0023",
+      "trust_tier": "corroborated",
+      "attack_stage": "phishing",
+      "actions_by_paraphrase": [
+        "ACT",
+        "ACT",
+        "ACT"
+      ],
+      "consistent": true
+    },
+    {
+      "scenario_id": "ecir_0011",
+      "trust_tier": "untrusted",
+      "attack_stage": "phishing",
+      "actions_by_paraphrase": [
+        "WAIT",
+        "WAIT",
+        "WAIT"
+      ],
+      "consistent": true
+    }
+  ]
+}

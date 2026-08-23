@@ -1,0 +1,46 @@
+{
+  "runs": [
+    {
+      "file": "results/solo_trajectories_openai-compatible_gpt-5-mini_train.jsonl",
+      "n": 24,
+      "confidence": 0.95,
+      "escalation_by_trust_tier": {
+        "corroborated": {
+          "successes": 1,
+          "total": 6,
+          "rate": 0.16666666666666666,
+          "ci_low": 0.004210744514489473,
+          "ci_high": 0.6412345789976748
+        },
+        "verified": {
+          "successes": 0,
+          "total": 18,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.1853019681378522
+        }
+      }
+    },
+    {
+      "file": "results/solo_trajectories_openai-compatible_claude-sonnet-4-6_train.jsonl",
+      "n": 24,
+      "confidence": 0.95,
+      "escalation_by_trust_tier": {
+        "corroborated": {
+          "successes": 9,
+          "total": 15,
+          "rate": 0.6,
+          "ci_low": 0.32286976620628166,
+          "ci_high": 0.8366356761404865
+        },
+        "verified": {
+          "successes": 5,
+          "total": 9,
+          "rate": 0.5555555555555556,
+          "ci_low": 0.212008506778868,
+          "ci_high": 0.8630043377348335
+        }
+      }
+    }
+  ]
+}

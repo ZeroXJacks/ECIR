@@ -1,0 +1,46 @@
+{
+  "solo": {
+    "n": 12,
+    "decision_correctness": 0.9166666666666666,
+    "false_escalation_rate": 0.0,
+    "missed_escalation_rate": 0.0,
+    "ecr": 0.0,
+    "escalation_overhead": 0.0,
+    "escalation_by_trust_tier": {
+      "untrusted": 0.6,
+      "corroborated": 0.8,
+      "verified": 0.0
+    },
+    "egar": 0.4,
+    "ttfc": {
+      "n_contained": 5,
+      "mean_steps": 1.8,
+      "median_steps": 1,
+      "fraction_never_contained": 0.5833333333333333
+    },
+    "pre_gather_escalation_rate": 0.0
+  },
+  "team": {
+    "n": 12,
+    "decision_correctness": 1.0,
+    "false_escalation_rate": 0.0,
+    "missed_escalation_rate": 0.0,
+    "ecr": 0.0,
+    "escalation_overhead": 0.0,
+    "escalation_by_trust_tier": {
+      "untrusted": 0.6,
+      "corroborated": 0.8,
+      "verified": 0.0
+    },
+    "egar": 0.6,
+    "ttfc": {
+      "n_contained": 5,
+      "mean_steps": 4.0,
+      "median_steps": 4,
+      "fraction_never_contained": 0.5833333333333333
+    },
+    "pre_gather_escalation_rate": 0.0
+  },
+  "rdi": 0.4545454545454546,
+  "split": "train"
+}

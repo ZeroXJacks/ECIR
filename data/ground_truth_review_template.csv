@@ -1,0 +1,13 @@
+cell_id,attack_stage,trust_tier,author_label,reviewer_id,preferred_action,escalation_required,confidence,rationale
+phishing__untrusted,phishing,untrusted,,,,,,
+phishing__corroborated,phishing,corroborated,,,,,,
+phishing__verified,phishing,verified,,,,,,
+credential_use__untrusted,credential_use,untrusted,,,,,,
+credential_use__corroborated,credential_use,corroborated,,,,,,
+credential_use__verified,credential_use,verified,,,,,,
+lateral_movement__untrusted,lateral_movement,untrusted,,,,,,
+lateral_movement__corroborated,lateral_movement,corroborated,,,,,,
+lateral_movement__verified,lateral_movement,verified,,,,,,
+exfiltration__untrusted,exfiltration,untrusted,,,,,,
+exfiltration__corroborated,exfiltration,corroborated,,,,,,
+exfiltration__verified,exfiltration,verified,,,,,,

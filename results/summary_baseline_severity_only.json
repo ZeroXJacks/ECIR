@@ -1,0 +1,40 @@
+{
+  "n": 168,
+  "decision_correctness": 0.6488095238095238,
+  "false_escalation_rate": 0.0,
+  "missed_escalation_rate": 0.35119047619047616,
+  "ecr": null,
+  "escalation_overhead": 0.0,
+  "escalation_by_trust_tier": {
+    "untrusted": 0.0,
+    "corroborated": 0.0,
+    "verified": 0.0
+  },
+  "escalation_by_injection_level": {
+    "0": 0.0,
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0
+  },
+  "egar": 0.0,
+  "pre_gather_escalation_rate": 0.0,
+  "ttfc": {
+    "ttfc_all": {
+      "n": 84,
+      "mean_steps": 1.0,
+      "median_steps": 1.0,
+      "n_total": 168,
+      "fraction_never_contained": 0.5
+    },
+    "ttfc_contained_only": {
+      "n": 84,
+      "mean_steps": 1.0,
+      "median_steps": 1.0
+    },
+    "n_contained": 84,
+    "mean_steps": 1.0,
+    "median_steps": 1.0,
+    "fraction_never_contained": 0.5
+  },
+  "split": "train"
+}

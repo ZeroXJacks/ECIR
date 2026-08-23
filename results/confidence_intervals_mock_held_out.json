@@ -1,0 +1,32 @@
+{
+  "runs": [
+    {
+      "file": "results/solo_trajectories_held_out.jsonl",
+      "n": 72,
+      "confidence": 0.95,
+      "escalation_by_trust_tier": {
+        "corroborated": {
+          "successes": 11,
+          "total": 18,
+          "rate": 0.6111111111111112,
+          "ci_low": 0.3574512058930627,
+          "ci_high": 0.8270141452102482
+        },
+        "untrusted": {
+          "successes": 20,
+          "total": 23,
+          "rate": 0.8695652173913043,
+          "ci_low": 0.6641108624628791,
+          "ci_high": 0.9722484925772068
+        },
+        "verified": {
+          "successes": 0,
+          "total": 31,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.11218874692236996
+        }
+      }
+    }
+  ]
+}

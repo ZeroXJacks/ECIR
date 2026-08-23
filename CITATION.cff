@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use ECIR in your research, please cite it as below."
+authors:
+  - family-names: Al-Sabreen
+    given-names: Ibrahim Zain
+title: "ECIR: Escalation-Calibrated Incident Response"
+version: 0.1.0
+date-released: 2026-08-23
+url: "https://github.com/ZeroXJacks/ECIR"
+repository-code: "https://github.com/ZeroXJacks/ECIR"
+license: MIT
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Al-Sabreen
+      given-names: Ibrahim Zain
+  title: "Escalation-Calibrated Incident Response: An Auditable Pilot Framework for Evidence-Trust-Aware Human Escalation"
+  year: 2026
+  url: "https://arxiv.org/abs/PLACEHOLDER"
+  doi: "10.48550/arXiv.PLACEHOLDER"

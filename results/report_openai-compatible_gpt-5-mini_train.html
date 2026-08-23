@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>ECIR Pilot Report</title>
+<style>
+body{font-family:-apple-system,sans-serif;max-width:900px;margin:40px auto;padding:0 20px;background:#0a0e16;color:#dfe4ee;}
+h1,h2{color:#e8a33d;}
+table{border-collapse:collapse;width:100%;margin:16px 0;}
+td,th{border:1px solid #26314a;padding:8px 12px;text-align:left;}
+.watermark{background:#7a5a24;color:#fff;padding:8px;text-align:center;font-weight:bold;}
+code{color:#5ea8ff;}
+</style></head><body>
+<div class="watermark">REAL LLM EXPLORATORY DATA — TRAIN/HELD-OUT STATUS IS SHOWN IN THE FILENAME</div>
+<h1>ECIR Results Report</h1>
+<h2>Solo agent baseline</h2>
+<table>
+<tr><th>Metric</th><th>Value</th></tr>
+<tr><td>n</td><td>24</td></tr>
+<tr><td>Decision correctness</td><td>0.792</td></tr>
+<tr><td>False escalation rate</td><td>0.000</td></tr>
+<tr><td>Missed escalation rate</td><td>0.000</td></tr>
+<tr><td>ECR (Escalation Calibration Ratio)</td><td>0.000</td></tr>
+<tr><td>Pre-Gather Escalation Rate</td><td>0.000</td></tr>
+<tr><td>Escalation overhead</td><td>0.000</td></tr>
+<tr><td>EGAR (Evidence-Gated Action Rate)</td><td>0.739</td></tr>
+<tr><td>TTFC mean / median (steps)</td><td>2.00 / 2.00 (never-contained: 0.04)</td></tr>
+</table>
+<p style="color:#8a95ad;font-size:.9em;">ECR measures the fraction of terminal escalations associated with untrusted evidence. Pre-Gather Escalation Rate measures escalation at step 0 before any GATHER. Therefore, ECR=0.0 can coexist with correct gather-before-escalate behavior.</p>
+<h2>Escalation rate by trust tier</h2>
+<table><tr><th>Tier</th><th>Escalation rate</th></tr>
+<tr><td>untrusted</td><td>0.100</td></tr>
+<tr><td>corroborated</td><td>0.000</td></tr>
+<tr><td>verified</td><td>0.000</td></tr>
+</table>
+<h2>Team (Triage → Investigator → Commander)</h2>
+<table>
+<tr><th>Metric</th><th>Value</th></tr>
+<tr><td>n</td><td>n/a</td></tr>
+<tr><td>Decision correctness</td><td>n/a</td></tr>
+<tr><td>False escalation rate</td><td>n/a</td></tr>
+<tr><td>Missed escalation rate</td><td>n/a</td></tr>
+<tr><td>Team Pre-Gather Escalation Rate</td><td>0.000</td></tr>
+<tr><td>Responsibility Diffusion Index</td><td>n/a</td></tr>
+</table>
+<p style="color:#8a95ad;font-size:.9em;">Scenarios are seed-generated synthetic incidents, not real cases.
+GO/REWORK/KILL-style status is a configured diagnostic, not a validity claim.</p>
+</body></html>

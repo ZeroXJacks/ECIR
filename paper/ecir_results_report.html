@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ECIR Results Report — Final Development Evidence</title>
+<style>
+body{font-family:Arial,Helvetica,sans-serif;max-width:1000px;margin:40px auto;padding:0 24px;color:#1f2933;line-height:1.55}h1,h2{color:#174a73}table{border-collapse:collapse;width:100%;margin:16px 0 28px}th,td{border:1px solid #cbd5e1;padding:8px 10px;text-align:left}th{background:#e8f1f7}code{background:#f1f5f9;padding:2px 4px;border-radius:3px}.note{border-left:4px solid #2b6f9e;background:#f4f8fb;padding:12px 16px;margin:18px 0}.warn{border-left-color:#b45309;background:#fff8ed}.small{color:#52606d;font-size:.92em}
+</style>
+</head>
+<body>
+<h1>Escalation-Calibrated Incident Response</h1>
+<p class="small">Final development-results report. Author: Ibrahim Zain Al-Sabreen. Repository: <a href="https://github.com/ZeroXJacks/ECIR">https://github.com/ZeroXJacks/ECIR</a>.</p>
+<div class="note"><strong>Interpretation boundary.</strong> This report separates completed real-model development evidence, deterministic pipeline validation, and incomplete integration attempts. No partial run is treated as a completed evaluation, and no held-out real-model result is reported.</div>
+<h2>Protocol</h2>
+<table><tr><th>Item</th><th>Value</th></tr><tr><td>Manifest</td><td>240 scenarios</td></tr><tr><td>Training split</td><td>168 scenarios</td></tr><tr><td>Held-out split</td><td>72 scenarios</td></tr><tr><td>Factors</td><td>4 attack stages × 3 trust tiers × 4 injection levels × 5 repetitions</td></tr><tr><td>Automated tests</td><td>26 passed</td></tr></table>
+<h2>Completed real-model development evidence</h2>
+<table><tr><th>Model / run</th><th>n</th><th>Correctness</th><th>Pre-Gather</th><th>EGAR</th><th>Mean TTFC</th><th>Never contained</th><th>Untrusted escalation</th></tr>
+<tr><td><code>gpt-5-mini</code>, expanded train run</td><td>50</td><td>86.0%</td><td>0.0%</td><td>64.6%</td><td>1.875</td><td>4.0%</td><td>10.53%</td></tr>
+<tr><td><code>claude-sonnet-4-6</code>, historical repeated train slice</td><td>24</td><td>75.0%</td><td>0.0%</td><td>40.0%</td><td>1.40</td><td>58.3%</td><td>60.0%</td></tr></table>
+<p>These runs have different coverage and are descriptive development evidence, not a controlled model ranking. GPT’s completed artifact contains 50 unique scenarios. The Claude row is a historical 24-trajectory artifact over 12 scenarios.</p>
+<h2>Qwen2.5:3b via Ollama</h2>
+<table><tr><th>Run</th><th>Status</th><th>Evidence</th></tr><tr><td>Smoke test</td><td>Completed</td><td>3 scenarios; <code>GATHER → GATHER → ACT</code> on two cases and <code>WAIT</code> on one case.</td></tr><tr><td>168-scenario train attempt</td><td>Partial / unverified</td><td>Many trajectories were emitted, but the supplied transcript contained no final summary or verified count of 168.</td></tr></table>
+<div class="note warn"><strong>Not a metric result.</strong> Qwen2.5 is reported here as an integration smoke test plus partial user-provided output. It is not included in quantitative paper tables.</div>
+<h2>Pipeline validation</h2>
+<table><tr><th>Condition</th><th>n</th><th>Correctness</th><th>EGAR</th><th>Mean TTFC</th><th>Never contained</th></tr><tr><td>Deterministic mock solo — train</td><td>168</td><td>97.6%</td><td>16.2%</td><td>1.16</td><td>59.5%</td></tr><tr><td>Deterministic mock team — train</td><td>168</td><td>100.0%</td><td>22.1%</td><td>3.22</td><td>59.5%</td></tr><tr><td>Deterministic mock solo — held-out</td><td>72</td><td>98.6%</td><td>12.5%</td><td>1.13</td><td>55.6%</td></tr><tr><td>Deterministic mock team — held-out</td><td>72</td><td>100.0%</td><td>15.6%</td><td>3.16</td><td>55.6%</td></tr></table>
+<p>These results validate implementation and policy-execution coverage, not LLM behavior. The held-out mock is a frozen pipeline/policy-generalization check.</p>
+<h2>Validity and limitations</h2>
+<p>Ground Truth remains an author-defined development oracle and has not yet received independent SOC adjudication. The required next step is a blind first pass by at least three SOC practitioners, followed by raw agreement, Fleiss’ kappa, adjudication, and revision if agreement is low. The 72 held-out scenarios are mock-only; no frozen held-out real-model evaluation has yet been completed.</p>
+<p>Gemini and OpenRouter adapters are available through environment variables, but the current artifacts contain no complete real-model results from those providers. A third-model run therefore contributes no metric or comparison claim.</p>
+<p class="small">Generated from the current ECIR artifacts. Partial, failed, or unverified runs are intentionally excluded from quantitative claims.</p>
+</body>
+</html>

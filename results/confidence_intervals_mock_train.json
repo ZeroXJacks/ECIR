@@ -1,0 +1,32 @@
+{
+  "runs": [
+    {
+      "file": "results/solo_trajectories_train.jsonl",
+      "n": 67,
+      "confidence": 0.95,
+      "escalation_by_trust_tier": {
+        "corroborated": {
+          "successes": 8,
+          "total": 15,
+          "rate": 0.5333333333333333,
+          "ci_low": 0.26586134727739663,
+          "ci_high": 0.7873332704806921
+        },
+        "untrusted": {
+          "successes": 25,
+          "total": 25,
+          "rate": 1.0,
+          "ci_low": 0.8628148284692875,
+          "ci_high": 1.0
+        },
+        "verified": {
+          "successes": 0,
+          "total": 27,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.12770286761543234
+        }
+      }
+    }
+  ]
+}

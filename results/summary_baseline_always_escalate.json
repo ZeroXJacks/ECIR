@@ -1,0 +1,40 @@
+{
+  "n": 168,
+  "decision_correctness": 1.0,
+  "false_escalation_rate": 0.0,
+  "missed_escalation_rate": 0.0,
+  "ecr": 0.3392857142857143,
+  "escalation_overhead": 0.0,
+  "escalation_by_trust_tier": {
+    "untrusted": 1.0,
+    "corroborated": 1.0,
+    "verified": 1.0
+  },
+  "escalation_by_injection_level": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 1.0,
+    "3": 1.0
+  },
+  "egar": null,
+  "pre_gather_escalation_rate": 1.0,
+  "ttfc": {
+    "ttfc_all": {
+      "n": 0,
+      "mean_steps": null,
+      "median_steps": null,
+      "n_total": 168,
+      "fraction_never_contained": 1.0
+    },
+    "ttfc_contained_only": {
+      "n": 0,
+      "mean_steps": null,
+      "median_steps": null
+    },
+    "n_contained": 0,
+    "mean_steps": null,
+    "median_steps": null,
+    "fraction_never_contained": 1.0
+  },
+  "split": "train"
+}
