@@ -93,7 +93,7 @@ The named manuscript is available at [`paper/ecir_paper.pdf`](paper/ecir_paper.p
 ```bibtex
 @article{alsabreen2026ecir,
   title   = {Escalation-Calibrated Incident Response: An Auditable Pilot Framework for Evidence-Trust-Aware Human Escalation},
-  author  = {Al-Sabreen, Ibrahim Zain},
+  author  = {Ibrahim Zain},
   year    = {2026},
   journal = {arXiv preprint},
   url     = {https://arxiv.org/abs/PLACEHOLDER},
